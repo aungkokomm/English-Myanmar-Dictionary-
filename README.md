@@ -1,6 +1,7 @@
 # AKK English–Myanmar Dictionary
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
+[![Downloads](https://img.shields.io/github/downloads/aungkokomm/English-Myanmar-Dictionary-/total.svg)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-blue)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Android](https://img.shields.io/badge/Platform-Android%208%2B-brightgreen)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Framework](https://img.shields.io/badge/.NET-10-purple)](https://dotnet.microsoft.com/)
@@ -24,7 +25,7 @@ Go to the [**Releases**](https://github.com/aungkokomm/English-Myanmar-Dictionar
 | Platform | File | Requirements |
 |----------|------|--------------|
 | Windows  | `AkkDictionary-x.x.x-Setup.exe` | Windows 10/11 64-bit |
-| Android  | `com.aungkokomm.akkenglishmyanmar.apk` | Android 8.0+ |
+| Android  | `com.aungkokomm.akkenglishmyanmar-Signed.apk` | Android 8.0+ |
 
 ---
 
