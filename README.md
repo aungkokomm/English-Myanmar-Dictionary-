@@ -1,7 +1,7 @@
 # AKK English–Myanmar Dictionary
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
-[![Downloads](https://img.shields.io/github/downloads/aungkokomm/English-Myanmar-Dictionary-/total.svg)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
+[![Downloads](https://img.shields.io/github/downloads/aungkokomm/English-Myanmar-Dictionary-/total?label=Downloads&logo=github)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2B-blue)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Android](https://img.shields.io/badge/Platform-Android%207.0%2B-brightgreen)](https://github.com/aungkokomm/English-Myanmar-Dictionary-/releases)
 [![Framework](https://img.shields.io/badge/.NET-10-purple)](https://dotnet.microsoft.com/)
